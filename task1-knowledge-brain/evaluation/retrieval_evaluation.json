@@ -1,0 +1,58 @@
+[
+    {
+        "question": "Can I send a mass email campaign?",
+        "expected_answer": true,
+        "keyword_found": true,
+        "source_available": true,
+        "top_distance": 0.2583,
+        "passed": true
+    },
+    {
+        "question": "How do I create email accounts?",
+        "expected_answer": true,
+        "keyword_found": true,
+        "source_available": true,
+        "top_distance": 0.3241,
+        "passed": true
+    },
+    {
+        "question": "How can I set up a payment gateway?",
+        "expected_answer": true,
+        "keyword_found": true,
+        "source_available": true,
+        "top_distance": 0.282,
+        "passed": true
+    },
+    {
+        "question": "How do I manage domain mailboxes?",
+        "expected_answer": true,
+        "keyword_found": true,
+        "source_available": true,
+        "top_distance": 0.3124,
+        "passed": true
+    },
+    {
+        "question": "How do I configure a website menu?",
+        "expected_answer": true,
+        "keyword_found": true,
+        "source_available": true,
+        "top_distance": 0.6347,
+        "passed": true
+    },
+    {
+        "question": "How can I train a pet dog?",
+        "expected_answer": false,
+        "keyword_found": false,
+        "source_available": true,
+        "top_distance": 0.8881,
+        "passed": true
+    },
+    {
+        "question": "What is the capital of Japan?",
+        "expected_answer": false,
+        "keyword_found": false,
+        "source_available": true,
+        "top_distance": 0.8458,
+        "passed": true
+    }
+]

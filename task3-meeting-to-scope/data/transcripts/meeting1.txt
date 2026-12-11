@@ -1,0 +1,7 @@
+Client: We need a customer support dashboard.
+Client: The dashboard should show total tickets, resolved tickets, and pending tickets.
+Client: We need filters for date and ticket priority.
+Project Manager: We can include these requirements in the project scope.
+Client: We will provide the sample customer support data.
+Client: Can the dashboard export reports to Excel?
+Project Manager: We need to check whether this feature is supported.
