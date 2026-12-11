@@ -1,0 +1,403 @@
+
+[
+  {
+    "email_id": "EMAIL001",
+    "from": "customer1@example.com",
+    "subject": "Create a new email account",
+    "body": "How can I create a new email account for my business?",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL002",
+    "from": "customer2@example.com",
+    "subject": "Website not loading",
+    "body": "Our website has been unavailable since this morning. Please help urgently.",
+    "category": "technical_issue",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL003",
+    "from": "customer3@example.com",
+    "subject": "Duplicate payment",
+    "body": "I was charged twice for my subscription. Please refund the extra payment.",
+    "category": "billing",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL004",
+    "from": "customer4@example.com",
+    "subject": "Update account email",
+    "body": "I need to change the email address associated with my account.",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL005",
+    "from": "customer5@example.com",
+    "subject": "Complaint about support",
+    "body": "I contacted support several times but nobody resolved my issue. I am disappointed.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL006",
+    "from": "customer6@example.com",
+    "subject": "Change website logo",
+    "body": "Please explain how to replace my current website logo.",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL007",
+    "from": "customer7@example.com",
+    "subject": "Password reset problem",
+    "body": "I am not receiving the password reset email. Please help me access my account.",
+    "category": "account_management",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL008",
+    "from": "customer8@example.com",
+    "subject": "Payment failed",
+    "body": "My payment failed but the amount was deducted from my bank account.",
+    "category": "billing",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL009",
+    "from": "customer9@example.com",
+    "subject": "Add a new website page",
+    "body": "How can I add an About Us page to my website?",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL010",
+    "from": "customer10@example.com",
+    "subject": "Website loading slowly",
+    "body": "My website takes a long time to load. Please investigate this issue.",
+    "category": "technical_issue",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL011",
+    "from": "customer11@example.com",
+    "subject": "Cancel subscription",
+    "body": "I would like to cancel my current subscription. Please guide me.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL012",
+    "from": "customer12@example.com",
+    "subject": "Domain connection problem",
+    "body": "I connected my domain but my website is not opening.",
+    "category": "technical_issue",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL013",
+    "from": "customer13@example.com",
+    "subject": "Change contact number",
+    "body": "How can I update the phone number in my account?",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL014",
+    "from": "customer14@example.com",
+    "subject": "Poor customer experience",
+    "body": "I have been waiting several days for support. This delay is unacceptable.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL015",
+    "from": "customer15@example.com",
+    "subject": "Create a new mailbox",
+    "body": "How do I create a new mailbox for one of my employees?",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL016",
+    "from": "customer16@example.com",
+    "subject": "Unexpected invoice",
+    "body": "I received an invoice that I do not understand. Please explain the charges.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL017",
+    "from": "customer17@example.com",
+    "subject": "Admin login not working",
+    "body": "I cannot log in to the admin dashboard even with the correct password.",
+    "category": "technical_issue",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL018",
+    "from": "customer18@example.com",
+    "subject": "Update business address",
+    "body": "I need to change the business address displayed on my website.",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL019",
+    "from": "customer19@example.com",
+    "subject": "Request for compensation",
+    "body": "The service interruption affected my business. I want compensation for the downtime.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL020",
+    "from": "customer20@example.com",
+    "subject": "Add social media links",
+    "body": "How can I add Facebook and Instagram links to my website?",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL021",
+    "from": "customer21@example.com",
+    "subject": "Duplicate subscription charge",
+    "body": "My card was charged twice this month. Please investigate and advise.",
+    "category": "billing",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL022",
+    "from": "customer22@example.com",
+    "subject": "Images not displaying",
+    "body": "Images uploaded to my website are not displaying correctly.",
+    "category": "technical_issue",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL023",
+    "from": "customer23@example.com",
+    "subject": "Change account email",
+    "body": "I no longer use my registered email address. How can I update it?",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL024",
+    "from": "customer24@example.com",
+    "subject": "Unresolved support ticket",
+    "body": "My previous support ticket was closed without resolving my issue. Please reopen it.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL025",
+    "from": "customer25@example.com",
+    "subject": "Configure email forwarding",
+    "body": "I want emails received at one mailbox to be forwarded to another address.",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL026",
+    "from": "customer26@example.com",
+    "subject": "Subscription upgrade",
+    "body": "I want to upgrade my current subscription. Please share the available steps.",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL027",
+    "from": "customer27@example.com",
+    "subject": "SSL certificate warning",
+    "body": "Visitors are seeing a security warning when opening my website.",
+    "category": "technical_issue",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL028",
+    "from": "customer28@example.com",
+    "subject": "Change username",
+    "body": "Can I change the username used to access my account?",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL029",
+    "from": "customer29@example.com",
+    "subject": "Very disappointed with service",
+    "body": "The issue has affected my business for days. I need someone to take responsibility.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL030",
+    "from": "customer30@example.com",
+    "subject": "Create a contact form",
+    "body": "I want visitors to contact me through a form on my website. How do I set it up?",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL031",
+    "from": "customer31@example.com",
+    "subject": "Invoice payment confirmation",
+    "body": "I paid my latest invoice but my account still shows an outstanding balance.",
+    "category": "billing",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL032",
+    "from": "customer32@example.com",
+    "subject": "Website showing error",
+    "body": "My website displays an internal server error when I open it.",
+    "category": "technical_issue",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL033",
+    "from": "customer33@example.com",
+    "subject": "Update profile information",
+    "body": "I need to update my name and profile details in the account.",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL034",
+    "from": "customer34@example.com",
+    "subject": "Request to speak to manager",
+    "body": "I am unhappy with the support I received and would like to speak to a manager.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL035",
+    "from": "customer35@example.com",
+    "subject": "Add products to website",
+    "body": "How can I add new products and descriptions to my website?",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL036",
+    "from": "customer36@example.com",
+    "subject": "Refund status",
+    "body": "I was told a refund was processed but it has not appeared in my account.",
+    "category": "billing",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL037",
+    "from": "customer37@example.com",
+    "subject": "Website editor not responding",
+    "body": "The website editor freezes whenever I try to save changes.",
+    "category": "technical_issue",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL038",
+    "from": "customer38@example.com",
+    "subject": "Account access for employee",
+    "body": "I want to provide a new employee with access to our business account.",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL039",
+    "from": "customer39@example.com",
+    "subject": "Repeated service outage",
+    "body": "This is the third outage this week. I am extremely dissatisfied.",
+    "category": "complaint",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL040",
+    "from": "customer40@example.com",
+    "subject": "Change website theme",
+    "body": "I want to change the design theme of my website. Please explain the process.",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL041",
+    "from": "customer41@example.com",
+    "subject": "Payment method update",
+    "body": "My old card has expired. How can I add a new payment method?",
+    "category": "billing",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL042",
+    "from": "customer42@example.com",
+    "subject": "Email delivery failure",
+    "body": "Emails sent from my business mailbox are not reaching customers.",
+    "category": "technical_issue",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL043",
+    "from": "customer43@example.com",
+    "subject": "Deactivate user account",
+    "body": "One employee has left the company. How can I deactivate their account?",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL044",
+    "from": "customer44@example.com",
+    "subject": "Complaint about billing support",
+    "body": "I have contacted billing support multiple times and still have no explanation for the charges.",
+    "category": "complaint",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL045",
+    "from": "customer45@example.com",
+    "subject": "Add a new administrator",
+    "body": "Please explain how to add another administrator to manage the website.",
+    "category": "how_to",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL046",
+    "from": "customer46@example.com",
+    "subject": "Unexpected renewal",
+    "body": "My subscription renewed automatically. I did not expect this charge. Please investigate.",
+    "category": "billing",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL047",
+    "from": "customer47@example.com",
+    "subject": "Website search not working",
+    "body": "The search feature on my website is returning no results.",
+    "category": "technical_issue",
+    "priority": "high"
+  },
+  {
+    "email_id": "EMAIL048",
+    "from": "customer48@example.com",
+    "subject": "Change account password",
+    "body": "I want to change my account password. Please provide the instructions.",
+    "category": "account_management",
+    "priority": "normal"
+  },
+  {
+    "email_id": "EMAIL049",
+    "from": "customer49@example.com",
+    "subject": "Urgent unresolved issue",
+    "body": "I have an urgent issue that has not been resolved despite several follow-ups.",
+    "category": "complaint",
+    "priority": "urgent"
+  },
+  {
+    "email_id": "EMAIL050",
+    "from": "customer50@example.com",
+    "subject": "Set up website notifications",
+    "body": "How can I configure notifications when a customer submits a form?",
+    "category": "how_to",
+    "priority": "normal"
+  }
+]

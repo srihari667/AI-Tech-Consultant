@@ -1,0 +1,402 @@
+[
+    {
+        "email_id": "EMAIL001",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL002",
+        "category": "technical_issue",
+        "priority": "urgent",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL003",
+        "category": "billing",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL004",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL005",
+        "category": "complaint",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL006",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL007",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL008",
+        "category": "billing",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL009",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL010",
+        "category": "technical_issue",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL011",
+        "category": "billing",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL012",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL013",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL014",
+        "category": "complaint",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL015",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL016",
+        "category": "billing",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL017",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL018",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL019",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL020",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL021",
+        "category": "billing",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL022",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL023",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL024",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL025",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL026",
+        "category": "billing",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL027",
+        "category": "how_to",
+        "priority": "urgent",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL028",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL029",
+        "category": "complaint",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL030",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL031",
+        "category": "billing",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL032",
+        "category": "technical_issue",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL033",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL034",
+        "category": "complaint",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL035",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL036",
+        "category": "billing",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL037",
+        "category": "technical_issue",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL038",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 1,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL039",
+        "category": "technical_issue",
+        "priority": "urgent",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL040",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL041",
+        "category": "billing",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL042",
+        "category": "technical_issue",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL043",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL044",
+        "category": "billing",
+        "priority": "high",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL045",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL046",
+        "category": "billing",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL047",
+        "category": "technical_issue",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL048",
+        "category": "account_management",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 2,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL049",
+        "category": "how_to",
+        "priority": "urgent",
+        "draft_status": "needs_human_review",
+        "source_count": 0,
+        "success": true
+    },
+    {
+        "email_id": "EMAIL050",
+        "category": "how_to",
+        "priority": "normal",
+        "draft_status": "needs_human_review",
+        "source_count": 3,
+        "success": true
+    }
+]

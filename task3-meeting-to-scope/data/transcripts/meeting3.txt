@@ -1,0 +1,7 @@
+Client: We reviewed the updated customer support dashboard scope.
+Client: We want a chart showing weekly ticket trends.
+Client: The dashboard must work on desktop and mobile.
+Project Manager: We will check the existing product capabilities.
+Client: We will provide the mobile layout preferences.
+Client: We need the dashboard completed before the next quarterly review.
+Client: Who will approve the final dashboard?

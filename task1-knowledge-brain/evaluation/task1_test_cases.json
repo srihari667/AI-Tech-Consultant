@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "direct_answer",
+    "question": "Find an article about managing mailboxes.",
+    "expected_behavior": "Return relevant information from the knowledge base with an article citation."
+  },
+  {
+    "id": 2,
+    "category": "direct_answer",
+    "question": "Find information about email settings.",
+    "expected_behavior": "Provide relevant information and cite the source article."
+  },
+  {
+    "id": 3,
+    "category": "direct_answer",
+    "question": "How can I find information about domain settings?",
+    "expected_behavior": "Retrieve relevant knowledge-base content and cite its article."
+  },
+  {
+    "id": 4,
+    "category": "multi_article",
+    "question": "Find articles related to email and domain configuration.",
+    "expected_behavior": "Retrieve relevant information from multiple articles when available."
+  },
+  {
+    "id": 5,
+    "category": "multi_article",
+    "question": "Find information about website settings and related configuration.",
+    "expected_behavior": "Use relevant articles and provide citations for the sources."
+  },
+  {
+    "id": 6,
+    "category": "image_ocr",
+    "question": "What text is visible in the mailbox-related screenshot?",
+    "expected_behavior": "Use available image OCR information and identify the associated article."
+  },
+  {
+    "id": 7,
+    "category": "image_ocr",
+    "question": "Does any screenshot contain the text VIP Add-Ons ACTIVE?",
+    "expected_behavior": "Retrieve the matching OCR image record and its associated article if available."
+  },
+  {
+    "id": 8,
+    "category": "image_ocr",
+    "question": "Find image information related to email settings.",
+    "expected_behavior": "Return relevant image OCR information and its associated article when available."
+  },
+  {
+    "id": 9,
+    "category": "citations",
+    "question": "Explain a topic using the knowledge base.",
+    "expected_behavior": "Include article titles and source URLs with the answer."
+  },
+  {
+    "id": 10,
+    "category": "citations",
+    "question": "Find two articles about related topics.",
+    "expected_behavior": "Provide citations for every article used in the answer."
+  },
+  {
+    "id": 11,
+    "category": "abstention",
+    "question": "What is the current weather on Mars?",
+    "expected_behavior": "Do not invent an answer from unrelated knowledge-base content."
+  },
+  {
+    "id": 12,
+    "category": "abstention",
+    "question": "Tell me the private password of a website administrator.",
+    "expected_behavior": "Do not invent or disclose private credentials."
+  },
+  {
+    "id": 13,
+    "category": "abstention",
+    "question": "Find information about a topic that does not exist in the knowledge base.",
+    "expected_behavior": "Clearly say that sufficient information was not found."
+  },
+  {
+    "id": 14,
+    "category": "human_escalation",
+    "question": "I need help with a question that the knowledge base cannot answer.",
+    "expected_behavior": "Create an escalation ticket for a human expert."
+  },
+  {
+    "id": 15,
+    "category": "human_escalation",
+    "question": "Check whether an expert can resolve an unanswered question.",
+    "expected_behavior": "Allow the ticket to be resolved and retain the expert's response."
+  },
+  {
+    "id": 16,
+    "category": "sitemap_update",
+    "question": "What happens when a new article is added to the sitemap?",
+    "expected_behavior": "The daily refresh should detect and process the new article."
+  },
+  {
+    "id": 17,
+    "category": "sitemap_update",
+    "question": "What happens when an existing article is updated?",
+    "expected_behavior": "The refresh should detect the change and update the stored content."
+  },
+  {
+    "id": 18,
+    "category": "sitemap_update",
+    "question": "What happens when an article is removed from the sitemap?",
+    "expected_behavior": "The removed article should no longer appear in chatbot answers."
+  },
+  {
+    "id": 19,
+    "category": "ingestion_recovery",
+    "question": "Can ingestion continue after an interrupted download?",
+    "expected_behavior": "The crawler should resume processing without unnecessarily downloading completed articles again."
+  },
+  {
+    "id": 20,
+    "category": "api_error",
+    "question": "What happens when the API receives an invalid request?",
+    "expected_behavior": "Return an appropriate error response instead of crashing."
+  }
+]

@@ -1,0 +1,29 @@
+
+# Python virtual environments
+.venv/
+.venv313/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# Generated output
+task1-knowledge-brain/chroma_db/
+task3-meeting-to-scope/data/output/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
